@@ -7,6 +7,8 @@ A darkroom-inspired web app that generates captions for uploaded photos using **
 
 Built with **PyTorch**, **FastAPI**, and **React + Vite + Tailwind CSS**.
 
+See [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) for architecture and workflow diagrams.
+
 ---
 
 ## Features
