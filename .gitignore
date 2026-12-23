@@ -1,0 +1,51 @@
+# Python virtual environments
+.venv/
+venv/
+env/
+
+# Python cache & compiled files
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+
+# Environment variables / secrets
+.env
+.env.*
+frontend/.env
+frontend/.env.*
+
+# Node / Frontend
+node_modules/
+dist/
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+npm-debug.log*
+
+# Model weights, checkpoints & large data files
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.onnx
+*.bin
+model/best_model.pt
+
+# Tunnel / executables / logs
+*.exe
+cloudflared.exe
+*.log
+
+# Saved training feedback
+data/feedback/
+
+# Local UI backups
+frontend/src/App.backup.jsx
+frontend/src/App.v2.backup.jsx
+
+# Editor & OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
